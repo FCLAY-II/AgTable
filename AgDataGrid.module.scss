@@ -1,0 +1,64 @@
+.root {
+  animation: fade_in_card;
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+  margin-bottom: 40px;
+  //Перебиваем жирность заголовка
+  div[role="columnheader"] {
+    span {
+      font-weight: bold;
+    }
+  }
+}
+
+
+.addComponentsWrapper {
+  display: flex;
+  align-items: center;
+  background: var(--gray-palettes-5);
+  justify-content: flex-end;
+  padding-bottom: 20px;
+
+  &WithSubTitle {
+    justify-content: space-between;
+  }
+}
+
+.totalCounter {
+  background: inherit;
+  text-align: right;
+}
+
+.wrapperCount {
+  display: flex;
+  align-items: center;
+}
+
+.gridWrapper {
+  width: 100%;
+}
+
+.gridWrapperHidden {
+  //Нужно чтобы нормально отображить загрузку пустую страницу во время запроса
+  height: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden;
+}
+
+.detailRowWrapper {
+  padding-inline: 16px;
+}
+
+.collapseIcon {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.collapseIconOpen {
+  transform: rotate(180deg);
+}
+
+.expandableRowCursor {
+  cursor: pointer;
+}
+
